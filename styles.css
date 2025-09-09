@@ -1,0 +1,236 @@
+/* CSS Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* CSS Custom Properties for consistency */
+:root {
+    --color-primary-brown: hsl(14, 45%, 36%);
+    --color-accent-rose: hsl(332, 51%, 32%);
+    --color-background-cream: hsl(30, 54%, 90%);
+    --color-background-light-rose: hsl(330, 100%, 98%);
+    --color-text-dark: hsl(30, 10%, 34%);
+    --color-white: #ffffff;
+    --color-divider: hsl(30, 18%, 87%);
+    
+    --spacing-xs: 8px;
+    --spacing-sm: 16px;
+    --spacing-md: 24px;
+    --spacing-lg: 32px;
+    --spacing-xl: 40px;
+    
+    --font-size-base: 16px;
+    --font-size-lg: 18px;
+    --font-size-xl: 24px;
+    --font-size-2xl: 32px;
+    --font-size-3xl: 40px;
+}
+
+/* Body styles */
+body {
+    font-family: "Young Serif", serif;
+    line-height: 1.6;
+    background-color: var(--color-background-cream);
+    font-size: var(--font-size-base);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: var(--spacing-md) 0;
+}
+
+/* Main content container */
+.main-content {
+   background-color: var(--color-white);
+    width: 100%;           /* Mobile: full width */
+    max-width: 1440px;
+    min-width: 375px;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Image section */
+.page-image {
+    padding: var(--spacing-md) var(--spacing-md) 0;
+}
+
+.page-image img {
+    width: 100%;
+    border-radius: 12px;
+    display: block;
+}
+
+/* Header content */
+.header-content {
+    padding: var(--spacing-md) var(--spacing-xl);
+}
+
+.page-header {
+    font-size: var(--font-size-3xl);
+    font-weight: 400;
+    color: var(--color-text-dark);
+    margin-bottom: var(--spacing-sm);
+}
+
+.header-content p {
+    font-size: var(--font-size-base);
+    color: var(--color-text-dark);
+    line-height: 1.5;
+}
+
+/* Preparation section */
+.preparation-content {
+    background-color: var(--color-background-light-rose);
+    margin: 0 var(--spacing-xl) var(--spacing-md);
+    padding: var(--spacing-md);
+    border-radius: 12px;
+}
+
+.preparation-header {
+    color: var(--color-accent-rose);
+    font-size: var(--font-size-lg);
+    margin-bottom: var(--spacing-sm);
+}
+
+.preparation-list {
+    padding-left: var(--spacing-md);
+}
+
+.preparation-list li {
+    margin-bottom: var(--spacing-xs);
+    color: var(--color-text-dark);
+}
+
+.preparation-list li::marker {
+    color: var(--color-accent-rose);
+}
+
+.preparation-list li strong {
+    color: var(--color-text-dark);
+}
+
+/* Ingredients section */
+.ingredients-section {
+    padding: 0 var(--spacing-xl) var(--spacing-md);
+}
+
+.ingredient-header {
+    color: var(--color-primary-brown);
+    font-size: var(--font-size-xl);
+    margin-bottom: var(--spacing-sm);
+}
+
+.ingredient-list {
+    padding-left: var(--spacing-md);
+}
+
+.ingredient-list li {
+    margin-bottom: var(--spacing-xs);
+    color: var(--color-text-dark);
+}
+
+.ingredient-list li::marker {
+    color: var(--color-primary-brown);
+}
+
+/* Divider */
+.first-hr {
+    width: calc(100% - (var(--spacing-xl) * 2));
+    height: 1px;
+    background-color: var(--color-divider);
+    margin: var(--spacing-md) var(--spacing-xl);
+    border: none;
+}
+
+/* Instructions section */
+.instruction-section {
+    padding: 0 var(--spacing-xl) var(--spacing-md);
+}
+
+.instruction-header {
+    color: var(--color-primary-brown);
+    font-size: var(--font-size-xl);
+    margin-bottom: var(--spacing-sm);
+}
+
+.instruction-list {
+    padding-left: var(--spacing-md);
+}
+
+.instruction-list li {
+    margin-bottom: var(--spacing-sm);
+    color: var(--color-text-dark);
+    line-height: 1.5;
+}
+
+.instruction-list li::marker {
+    color: var(--color-primary-brown);
+    font-weight: bold;
+}
+
+.instruction-list li strong {
+    color: var(--color-text-dark);
+    font-weight: bold;
+}
+
+/* Nutrition section */
+.nutrition-section {
+    padding: 0 var(--spacing-xl) var(--spacing-xl);
+}
+
+.nutrition-header {
+    color: var(--color-primary-brown);
+    font-size: var(--font-size-xl);
+    margin-bottom: var(--spacing-sm);
+}
+
+.nutrition-section p {
+    color: var(--color-text-dark);
+    margin-bottom: var(--spacing-md);
+    line-height: 1.5;
+}
+
+/* Nutrition table */
+.nutrition-table {
+    margin: 0;
+}
+
+.meta-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: var(--spacing-sm) 0;
+}
+
+.meta-container:not(:last-child) {
+    border-bottom: 1px solid var(--color-divider);
+}
+
+.meta-term {
+    color: var(--color-text-dark);
+    font-weight: normal;
+}
+
+.meta-value {
+    color: var(--color-primary-brown);
+    font-weight: bold;
+}
+
+/* Improved contrast and readability */
+strong {
+    font-weight: 600;
+}
+
+@media (min-width:768px){
+    .main-content{
+        width: 80%;
+    }
+}
+
+@media (min-width:1440px){
+    .main-content{
+        width: 60%;
+    }
+}
